@@ -1,8 +1,9 @@
+@font-face{font-family:"Minecraft Five";src:url("assets/minecraft-five-bold.otf") format("opentype");font-weight:100 900;font-display:swap}
 :root{--bg:#1e1e1f;--panel:#313233;--ink:#fff;--mute:#d0d1d4;--green:#3c8527;--dark:#1d4d13;--edge:#000;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
-h1,h2,h3,summary,.btn,.brand,.price,.stats dd,.handle strong{font-family:"Pixelify Sans",system-ui,sans-serif}
+h1,h2,h3,summary,.btn,.brand,.price,.stats dd,.handle strong{font-family:"Minecraft Five",system-ui,sans-serif}
 h1,h2,h3{line-height:1.1;text-shadow:3px 3px 0 var(--edge)}
 h1{font-size:clamp(2.6rem,7vw,4.8rem);max-width:16ch;margin-inline:auto}
 h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.5rem;text-align:center}
@@ -90,3 +91,11 @@ dialog p{margin:.75rem auto 0;max-width:none}
 .clients li{background:none;border:0;box-shadow:none;padding:0}
 .clients img{width:100%;height:auto;aspect-ratio:1;margin:0 0 .6rem}
 @media(max-width:560px){.clients{gap:1.25rem 1rem}.clients h3{font-size:1.1rem}}
+
+/* This font is wide, so it gets smaller sizes and a lighter shadow */
+h1,h2,h3{letter-spacing:.01em;line-height:1.25;text-shadow:2px 2px 0 var(--edge)}
+h1{font-size:clamp(1.8rem,5.5vw,3.6rem);max-width:20ch}
+h2{font-size:clamp(1.4rem,3.5vw,2.2rem)}
+h3{font-size:1.1rem}
+.stats dd{font-size:2rem}
+.handle strong{font-size:clamp(1.1rem,4.5vw,1.6rem);overflow-wrap:anywhere}
