@@ -18,11 +18,11 @@ copyBtn.addEventListener("click", async () => {
 const YT_KEY = "AIzaSyCqQk1VKH4rhE5VYSe7r1IQv8ZcV7PiHCQ";
 const fmt = n => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 2 }).format(n);
 
-async function getSubs(handle) {
-  const url = "https://www.googleapis.com/youtube/v3/channels?part=statistics&forHandle=" +
+async function getChannel(handle) {
+  const url = "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&forHandle=" +
     encodeURIComponent(handle) + "&key=" + YT_KEY;
   const j = await (await fetch(url)).json();
-  return Number(j.items[0].statistics.subscriberCount);
+  return j.items[0];
 }
 
 (async () => {
@@ -31,7 +31,18 @@ async function getSubs(handle) {
   const els = [...document.querySelectorAll("[data-handle]")].filter(e => !e.dataset.handle.startsWith("REPLACE"));
   await Promise.all(els.map(async el => {
     try {
-      const n = await getSubs(el.dataset.handle);
+      const ch = await getChannel(el.dataset.handle);
+      const n = Number(ch.statistics.subscriberCount);
+      const pic = ch.snippet.thumbnails.high.url;
+      // client cards get their picture, your own handle updates the logo
+      const imgs = el.classList.contains("client")
+        ? [el.closest("li").querySelector("img")]
+        : [...document.querySelectorAll(".brand img, link[rel~=icon]")];
+      imgs.forEach(i => {
+        if (!i) return;
+        if (i.tagName === "LINK") i.href = pic;
+        else { i.src = pic; i.style.visibility = ""; }
+      });
       el.textContent = fmt(n);
       if (el.classList.contains("client")) counts.push(n);
     } catch (e) { /* keep the fallback text */ }
