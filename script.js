@@ -39,3 +39,23 @@ async function getSubs(handle) {
   const big = document.getElementById("biggest");
   if (big && counts.length) big.textContent = fmt(Math.max(...counts));
 })();
+
+// My content section
+const YT_CHANNEL_ID = ""; // starts with UC (YouTube Settings > Advanced settings)
+const TWITCH_NAME = "fincykidyt";
+
+function addPlayer(id, src, title, fallback) {
+  const box = document.getElementById(id);
+  if (!src) { box.textContent = fallback; return; }
+  const f = document.createElement("iframe");
+  Object.assign(f, { src, title, loading: "lazy", allowFullscreen: true });
+  box.appendChild(f);
+}
+
+// "UU" + the rest of the channel ID is the channel's uploads playlist
+addPlayer("yt", YT_CHANNEL_ID && "https://www.youtube.com/embed/videoseries?list=UU" + YT_CHANNEL_ID.slice(2),
+  "My latest YouTube uploads", "New videos are on my YouTube channel.");
+
+// Twitch only plays on a real website, not from a file on your computer
+addPlayer("tw", location.hostname && "https://player.twitch.tv/?channel=" + TWITCH_NAME + "&parent=" + location.hostname + "&autoplay=false",
+  "My Twitch channel", "Catch my streams on Twitch.");
