@@ -59,3 +59,25 @@ addPlayer("yt", YT_CHANNEL_ID && "https://www.youtube.com/embed/videoseries?list
 // Twitch only plays on a real website, not from a file on your computer
 addPlayer("tw", location.hostname && "https://player.twitch.tv/?channel=" + TWITCH_NAME + "&parent=" + location.hostname + "&autoplay=false",
   "My Twitch channel", "Catch my streams on Twitch.");
+
+// Click a thumbnail to enlarge it
+const zoom = document.getElementById("zoom");
+document.querySelectorAll(".grid figure").forEach(fig => {
+  fig.setAttribute("role", "button");
+  const open = () => {
+    const img = fig.querySelector("img");
+    if (!img) return;
+    document.getElementById("zoomImg").src = img.src;
+    document.getElementById("zoomImg").alt = img.alt;
+    document.getElementById("zoomCap").textContent = fig.querySelector("figcaption").textContent;
+    zoom.showModal();
+  };
+  fig.addEventListener("click", open);
+  fig.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+  });
+});
+document.getElementById("zoomClose").addEventListener("click", () => zoom.close());
+document.getElementById("zoomOrder").addEventListener("click", () => zoom.close());
+// Clicking the dark background closes it too
+zoom.addEventListener("click", e => { if (e.target === zoom) zoom.close(); });
