@@ -111,3 +111,5 @@ h3{font-size:1.1rem}
 .redbox:hover{transform:none}
 .redbox::before{transition:transform .45s cubic-bezier(.4,0,.6,1)}
 @media(prefers-reduced-motion:reduce){.redbox::before{transition:none}}
+
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;max-width:none;margin-top:1.25rem}
