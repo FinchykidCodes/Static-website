@@ -125,7 +125,10 @@ document.getElementById("slots").textContent = SLOTS_OPEN > 0
 let toastTimer;
 function achievement(text) {
   const t = document.getElementById("toast");
-  t.textContent = "Achievement unlocked: " + text;
+  const img = new Image();
+  img.src = "assets/thanks-achievement.png";
+  img.alt = "Thanks for ordering. " + text;
+  t.replaceChildren(img);
   t.classList.add("show");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => t.classList.remove("show"), 3000);
