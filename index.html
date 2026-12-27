@@ -23,6 +23,7 @@
   <nav aria-label="Main">
     <a href="#content">Content</a><a href="#work">Thumbnails</a><a href="#clients">Clients</a><a href="#rates">Rates</a><a href="#process">Process</a><a href="#faq">FAQ</a>
   </nav>
+  <button type="button" class="btn small ghost" id="mute" aria-pressed="false">Sound on</button>
   <a class="btn small" href="#order">Order</a>
 </header>
 
@@ -69,7 +70,7 @@
     <h2>My content</h2>
     <div class="media">
       <article><h3>Latest uploads</h3><div class="player" id="yt"></div><a class="btn" href="https://www.youtube.com/@FinchykidYT" target="_blank" rel="noopener">Visit my YouTube</a></article>
-      <article><h3>Twitch</h3><div class="player" id="tw"></div><a class="btn" href="https://www.twitch.tv/finchykidyt" target="_blank" rel="noopener">Follow on Twitch</a></article>
+      <article><h3>Twitch</h3><p class="live" id="live" hidden>&#9679; Live now</p><div class="player" id="tw"></div><a class="btn" href="https://www.twitch.tv/finchykidyt" target="_blank" rel="noopener">Follow on Twitch</a></article>
     </div>
     <p class="socials"><a class="btn" href="https://x.com/Finchykid_" target="_blank" rel="noopener">Follow on X</a> <a class="btn" href="https://www.instagram.com/finchykid/" target="_blank" rel="noopener">Follow on Instagram</a></p>
   </section>
@@ -95,6 +96,7 @@
   </section>
 
   <section class="wrap" id="rates">
+    <p class="slots" id="slots"></p>
     <h2>What I make</h2>
     <div class="rates">
       <article class="hot">
@@ -142,6 +144,7 @@
   <section class="wrap order" id="order">
     <h2>Let's work together</h2>
     <p class="lead">Everything runs through Discord, so you see drafts as they happen and can ask questions fast.</p>
+    <p><button type="button" class="btn" id="template">Copy order template</button></p>
     <p class="handle"><span>Discord</span> <strong id="handle">@finchykid_mc</strong> <button type="button" id="copy" class="btn ghost small">Copy handle</button></p>
 
   </section>
@@ -153,6 +156,8 @@
   <p id="zoomCap"></p>
   <p><a class="btn" id="zoomOrder" href="#order">Order one like this</a> <button type="button" class="btn ghost" id="zoomClose">Close</button></p>
 </dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://player.twitch.tv/js/embed/v1.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
