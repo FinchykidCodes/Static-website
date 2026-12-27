@@ -15,7 +15,7 @@ copyBtn.addEventListener("click", async () => {
 });
 
 // Live YouTube subscriber counts (see "data-handle" attributes in index.html)
-const YT_KEY = "AIzaSyCqQk1VKH4rhE5VYSe7r1IQv8ZcV7PiHCQ";
+const YT_KEY = "PASTE_YOUR_KEY_HERE";
 const fmt = n => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 2 }).format(n);
 
 async function getSubs(handle) {
