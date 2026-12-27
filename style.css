@@ -1,158 +1,116 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Finchykid: thumbnails for creators</title>
-<meta name="description" content="Finchykid makes thumbnails for creators. Requests are open on Discord.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Finchykid: thumbnails for creators">
-<meta property="og:description" content="Thumbnails for creators. Requests are open.">
-<meta property="og:image" content="https://finchykid.carrd.co/assets/images/image09.jpg?v=434033a5">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+@font-face{font-family:"Minecraft Five";src:url("assets/minecraft-five-bold.otf") format("opentype");font-weight:100 900;font-display:swap}
+:root{--bg:#1e1e1f;--panel:#313233;--ink:#fff;--mute:#d0d1d4;--green:#3c8527;--dark:#1d4d13;--edge:#000;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3,summary,.btn,.brand,.price,.stats dd,.handle strong{font-family:"Minecraft Five",system-ui,sans-serif}
+h1,h2,h3{line-height:1.1;text-shadow:3px 3px 0 var(--edge)}
+h1{font-size:clamp(2.6rem,7vw,4.8rem);max-width:16ch;margin-inline:auto}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.5rem;text-align:center}
+h3{font-size:1.35rem;margin-bottom:.4rem}
+a{color:inherit}p{max-width:62ch}
+.wrap{max-width:1100px;margin:0 auto;padding:5rem 1.25rem 0}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--green);padding:.5rem 1rem;z-index:20}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
-<header class="bar">
-  <a class="brand" href="#top"><img src="https://finchykid.carrd.co/assets/images/image09.jpg?v=434033a5" alt="" onerror="this.remove()">Finchykid</a>
-  <nav aria-label="Main">
-    <a href="#content">Content</a><a href="#work">Thumbnails</a><a href="#clients">Clients</a><a href="#rates">Rates</a><a href="#process">Process</a><a href="#faq">FAQ</a>
-  </nav>
-  <a class="btn small" href="#order">Order</a>
-</header>
+.bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:1.25rem;padding:.6rem 1.25rem;background:var(--panel);border-bottom:3px solid var(--edge)}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:1.3rem;text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:34px;object-fit:cover}
+.bar nav{display:flex;gap:1.2rem}.bar nav a{text-decoration:none;color:var(--mute)}.bar nav a:hover{color:#fff}
 
-<main id="main">
-  <section class="hero wrap" id="top">
-    <p class="status">Requests are open</p>
-    <h1>Thumbnails people <span class="redbox">can't</span> scroll past.</h1>
-    <p class="lead">Hey, I'm Finchykid, an upcoming thumbnail maker. Tell me your video idea and I'll make it click.</p>
-    <p class="actions"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#order">Message me on Discord</a></p>
-  </section>
+.btn{display:inline-block;background:var(--green);color:#fff;border:2px solid var(--edge);box-shadow:inset 0 -4px 0 var(--dark),inset 2px 2px 0 rgba(255,255,255,.3);padding:.6rem 1.4rem .8rem;font-size:1.1rem;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}
+.btn:active{box-shadow:inset 0 3px 0 var(--dark);transform:translateY(2px)}
+.btn.ghost{background:#d0d1d4;color:#000;box-shadow:inset 0 -4px 0 #58585a,inset 2px 2px 0 #fff}
+.btn.small{padding:.3rem .9rem .5rem;font-size:1rem}
 
-  <div class="marquee" aria-hidden="true">
-    <div class="track">
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/blueberry-overhyped.jpg" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/ym-climber-hive-live.png" alt="" onerror="this.remove()"></div>
-      <div class="m"><img src="assets/hive-asmr.png" alt="" onerror="this.remove()"></div>
-    </div>
-  </div>
+.hero{text-align:center}.hero p{margin-inline:auto}
+.status{display:inline-block;background:var(--panel);border:2px solid var(--edge);padding:.2rem .8rem;margin-bottom:1.25rem}
+.lead{font-size:1.2rem;color:var(--mute);margin-block:1.25rem 1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;max-width:none}
 
-  <section class="wrap stats" aria-label="At a glance">
-    <dl><dt>First draft</dt><dd>48h</dd></dl>
-    <dl><dt>Revisions included</dt><dd>2</dd></dl>
-    <dl><dt>Biggest client channel</dt><dd id="biggest">5.2k</dd></dl>
-    <dl><dt>My YouTube subscribers</dt><dd data-handle="FinchykidYT">&ndash;</dd></dl>
-    <dl><dt>Thumbnails from</dt><dd>$10</dd></dl>
-  </section>
+.marquee{overflow:hidden;margin-top:4rem;border-block:3px solid var(--edge);padding:1rem 0;background:var(--panel)}
+.track{display:flex;gap:1rem;padding-right:1rem;width:max-content;animation:slide 27s linear infinite}
+.m{width:280px;aspect-ratio:16/9;flex:none;border:3px solid var(--edge);background:var(--bg)}
+.m img,.grid img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes slide{to{transform:translateX(-50%)}}
 
-  <section class="wrap" id="content">
-    <h2>My content</h2>
-    <div class="media">
-      <article><h3>Latest uploads</h3><div class="player" id="yt"></div><a class="btn" href="https://www.youtube.com/@FinchykidYT" target="_blank" rel="noopener">Visit my YouTube</a></article>
-      <article><h3>Twitch</h3><div class="player" id="tw"></div><a class="btn" href="https://www.twitch.tv/finchykidyt" target="_blank" rel="noopener">Follow on Twitch</a></article>
-    </div>
-    <p class="socials"><a class="btn" href="https://x.com/Finchykid_" target="_blank" rel="noopener">Follow on X</a> <a class="btn" href="https://www.instagram.com/finchykid/" target="_blank" rel="noopener">Follow on Instagram</a></p>
-  </section>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stats dl,.steps li,.rates article,blockquote,details,.order{background:var(--panel);border:3px solid var(--edge);box-shadow:inset 2px 2px 0 #5a5b5c}
+.stats dl{padding:1rem}.stats dd{font-size:2.4rem}.stats dt{color:var(--mute);font-size:.95rem}
 
-  <section class="wrap" id="work">
-    <h2>Thumbnails</h2>
-    <div class="grid">
-      <figure tabindex="0"><img src="assets/blueberry-overhyped.jpg" alt="Overhyped? thumbnail comparing Blueberry Client with other clients" onerror="this.remove()"><figcaption>Is Blueberry Client worth it?</figcaption></figure>
-      <figure tabindex="0"><img src="assets/ym-climber-hive-live.png" alt="Hive Live thumbnail with a pixel logo and a dark Minecraft skin" onerror="this.remove()"><figcaption>YM Climber</figcaption></figure>
-      <figure tabindex="0"><img src="assets/hive-asmr.png" alt="ASMR thumbnail with a Minecraft character and a keyboard" onerror="this.remove()"><figcaption>Hive ASMR</figcaption></figure>
-    </div>
-    <p class="note">Click or tap a piece to see it full size. More coming soon.</p>
-  </section>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.25rem}
+.grid figure{position:relative;aspect-ratio:16/9;overflow:hidden;border:3px solid var(--edge);background:var(--panel)}
+.grid figcaption{position:absolute;inset:auto 0 0;background:rgba(0,0,0,.85);padding:.6rem .9rem;transform:translateY(100%);transition:transform .2s}
+.grid figure:hover figcaption,.grid figure:focus figcaption{transform:none}
+.note{color:var(--mute);font-size:.95rem;margin:1rem auto 0;text-align:center}
 
-  <section class="wrap" id="clients">
-    <h2>Previous clients</h2>
-    <ul class="clients">
-      <li><img src="https://finchykid.carrd.co/assets/images/image07.jpg?v=434033a5" alt="" onerror="this.remove()"><h3>Apup566</h3><p><span class="client" data-handle="REPLACE_APUP566_HANDLE">5.24k</span></p></li>
-      <li><img src="https://finchykid.carrd.co/assets/images/image02.jpg?v=434033a5" alt="" onerror="this.remove()"><h3>B-Pup</h3><p><span class="client" data-handle="B-pup">370</span></p></li>
-      <li><img src="https://finchykid.carrd.co/assets/images/image05.jpg?v=434033a5" alt="" onerror="this.remove()"><h3>C-Pup</h3><p><span class="client" data-handle="REPLACE_CPUP_HANDLE">20</span></p></li>
-      <li><img src="https://finchykid.carrd.co/assets/images/image06.jpg?v=434033a5" alt="" onerror="this.remove()"><h3>XrastaMinecraft</h3><p><span class="client" data-handle="REPLACE_XRASTA_HANDLE"></span></p></li>
-    </ul>
-  </section>
+.rates{max-width:440px;margin:auto}.rates article{padding:1.5rem;display:flex;flex-direction:column;gap:.5rem}
+.price{font-size:1.8rem}.rates ul{list-style:none;padding:0;margin:.5rem 0 1rem}.rates li{padding:.35rem 0;border-top:1px solid #5a5b5c}
 
-  <section class="wrap" id="rates">
-    <h2>What I make</h2>
-    <div class="rates">
-      <article class="hot">
-        <p class="tag">Open for requests</p>
-        <h3>Thumbnails</h3><p class="price">from $10</p>
-        <ul><li>Upload-ready PNG</li><li>Render, composition and text</li><li>2 revisions, first draft in 48h</li></ul>
-        <a class="btn" href="#order">Request one</a>
-      </article>
-    </div>
-    <p class="note">Starting price. Final price depends on how complex the idea is.</p>
-  </section>
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.steps li{counter-increment:s;padding:1.1rem}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2rem;height:2rem;background:var(--green);border:2px solid var(--edge);margin-bottom:.7rem}
+code{background:var(--bg);padding:.1rem .4rem}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+blockquote{padding:1.25rem}blockquote footer{color:var(--mute);margin-top:.6rem}
+.about{text-align:center}.about p{margin:0 auto .8rem}.links{display:flex;gap:1.2rem;justify-content:center}
+details{padding:1rem;margin-bottom:.75rem}summary{font-size:1.2rem;cursor:pointer}details p{margin-top:.6rem;color:var(--mute)}
+.order{max-width:800px;margin-top:5rem;padding:2rem 1.25rem;text-align:center}.order p{margin-inline:auto}
+.handle{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.8rem;margin-top:1.5rem}.handle strong{font-size:1.8rem}
 
-  <section class="wrap" id="process">
-    <h2>Four steps</h2>
-    <ol class="steps">
-      <li><h3>Message me on Discord</h3><p>Add <code>@finchykid_mc</code> and send the video idea, your channel and your deadline.</p></li>
-      <li><h3>I pitch the idea</h3><p>One line and one sketch. You pay through PayPal and I start.</p></li>
-      <li><h3>Draft in 48 hours</h3><p>You get the full size plus a tiny crop, so you can judge it the way viewers will.</p></li>
-      <li><h3>Two revisions, then done</h3><p>The final PNG lands in your DMs, ready to upload.</p></li>
-    </ol>
-  </section>
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-bottom:3rem;color:var(--mute)}
+.foot p:last-child{display:flex;gap:1rem}
+.client:not(:empty)::after{content:" subscribers"}
+@media(max-width:720px){.bar nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-  <section class="wrap" id="kind-words">
-    <h2>Kind words</h2>
-    <div class="quotes">
-      <blockquote><p>"This work is impressive, would use it again."</p><footer>Anonymous client</footer></blockquote>
-      <blockquote><p>"Wish I had discovered them sooner."</p><footer>Anonymous client</footer></blockquote>
-    </div>
-  </section>
+.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:1.25rem}
+.media article{background:var(--panel);border:3px solid var(--edge);padding:1rem;text-align:center}
+.player{aspect-ratio:16/9;background:var(--bg);border:3px solid var(--edge);display:grid;place-items:center;margin:.75rem 0 1rem;color:var(--mute)}
+.player iframe{width:100%;height:100%;border:0}
 
-  <section class="wrap about" id="about">
-    <h2>About me</h2>
-    <p>I'm Finchykid, an upcoming creator who makes thumbnails for YouTube channels. I'm looking for work and I'm looking forward to working with you.</p>
-    <p class="links"><a href="https://www.youtube.com/@FinchykidYT">YouTube</a> <a href="https://www.twitch.tv/finchykidyt">Twitch</a> <a href="https://x.com/Finchykid_">X</a> <a href="https://www.instagram.com/finchykid/">Instagram</a> <a href="#order">Discord</a></p>
-  </section>
+.grid figure{cursor:zoom-in}
+dialog{margin:auto;width:min(1000px,94vw);padding:1rem;background:var(--panel);color:var(--ink);border:3px solid var(--edge);text-align:center}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{display:block;width:100%;max-height:70vh;object-fit:contain}
+dialog p{margin:.75rem auto 0;max-width:none}
+@media(max-width:720px){
+  .bar{flex-wrap:wrap}
+  .bar nav{display:flex;order:3;width:100%;overflow-x:auto;gap:1rem}
+  html{scroll-padding-top:115px}
+}
+.marquee:hover .track{animation-play-state:paused}
+.clients{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;text-align:center}
+.clients li{background:var(--panel);border:3px solid var(--edge);padding:1.25rem}
+.clients img{width:96px;height:96px;object-fit:cover;border:3px solid var(--edge);margin:0 auto .75rem;display:block}
+.clients p{margin:auto;color:var(--mute)}
 
-  <section class="wrap" id="faq">
-    <h2>Before you ask</h2>
-    <details><summary>How long does a thumbnail take?</summary><p>Most orders get a first draft within 48 hours.</p></details>
-    <details><summary>How many revisions do I get?</summary><p>Two rounds of revisions are included on every order.</p></details>
-    <details><summary>How do I pay?</summary><p>I take payment through PayPal.</p></details>
-    <details><summary>What do I get at the end?</summary><p>A full-size PNG, sent to you on Discord.</p></details>
-  </section>
+/* Clients: two-by-two squares with the name underneath */
+.clients{grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:2rem 4rem}
+.clients li{background:none;border:0;box-shadow:none;padding:0}
+.clients img{width:100%;height:auto;aspect-ratio:1;margin:0 0 .6rem}
+@media(max-width:560px){.clients{gap:1.25rem 1rem}.clients h3{font-size:1.1rem}}
 
-  <section class="wrap order" id="order">
-    <h2>Let's work together</h2>
-    <p class="lead">Everything runs through Discord, so you see drafts as they happen and can ask questions fast.</p>
-    <p class="handle"><span>Discord</span> <strong id="handle">@finchykid_mc</strong> <button type="button" id="copy" class="btn ghost small">Copy handle</button></p>
+/* This font is wide, so it gets smaller sizes and a lighter shadow */
+h1,h2,h3{letter-spacing:.01em;line-height:1.25;text-shadow:2px 2px 0 var(--edge)}
+h1{font-size:clamp(1.8rem,5.5vw,3.6rem);max-width:20ch}
+h2{font-size:clamp(1.4rem,3.5vw,2.2rem)}
+h3{font-size:1.1rem}
+.stats dd{font-size:2rem}
+.handle strong{font-size:clamp(1.1rem,4.5vw,1.6rem);overflow-wrap:anywhere}
 
-  </section>
-</main>
+/* Red box behind the headline on hover, like the "Overhyped?" thumbnail */
+.redbox{display:inline-block;position:relative;isolation:isolate;padding:0 .15em;margin:0 -.15em;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+.redbox::before{content:"";position:absolute;inset:0;z-index:-1;background:#f5111d;box-shadow:0 0 30px rgba(245,17,29,.6);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.redbox:hover{transform:rotate(-1.5deg) scale(1.03)}
+.redbox:hover::before{transform:scaleX(1)}
+@media(prefers-reduced-motion:reduce){.redbox,.redbox::before{transition:none}.redbox:hover{transform:none}}
 
-<footer class="wrap foot"><p>&copy; 2026 Finchykid</p><p><a href="https://www.youtube.com/@FinchykidYT">YouTube</a> <a href="https://www.twitch.tv/finchykidyt">Twitch</a> <a href="https://x.com/Finchykid_">X</a> <a href="https://www.instagram.com/finchykid/">Instagram</a> <a href="#order">Discord</a></p><p class="disclaimer">AI was used to help build this website. It was not used to make the thumbnails.</p></footer>
-<dialog id="zoom" aria-label="Thumbnail preview">
-  <img id="zoomImg" alt="">
-  <p id="zoomCap"></p>
-  <p><a class="btn" id="zoomOrder" href="#order">Order one like this</a> <button type="button" class="btn ghost" id="zoomClose">Close</button></p>
-</dialog>
-<script src="script.js"></script>
-</body>
-</html>
+/* Highlighter swipe: left to right, no tilt */
+.redbox:hover{transform:none}
+.redbox::before{transition:transform .45s cubic-bezier(.4,0,.6,1)}
+@media(prefers-reduced-motion:reduce){.redbox::before{transition:none}}
+
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;max-width:none;margin-top:1.25rem}
+.disclaimer{width:100%;max-width:none;text-align:center;font-size:.9rem}
