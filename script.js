@@ -81,3 +81,14 @@ document.getElementById("zoomClose").addEventListener("click", () => zoom.close(
 document.getElementById("zoomOrder").addEventListener("click", () => zoom.close());
 // Clicking the dark background closes it too
 zoom.addEventListener("click", e => { if (e.target === zoom) zoom.close(); });
+
+// Sound effects
+const highlightSound = new Audio("assets/highlight.mp3");
+const buttonSound = new Audio("assets/button.mp3");
+function play(sound) {
+  sound.currentTime = 0;
+  // Browsers block sound until the visitor has clicked or pressed a key once
+  sound.play().catch(() => {});
+}
+document.querySelector(".redbox").addEventListener("mouseenter", () => play(highlightSound));
+document.querySelectorAll(".btn").forEach(b => b.addEventListener("click", () => play(buttonSound)));
