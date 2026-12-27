@@ -99,3 +99,10 @@ h2{font-size:clamp(1.4rem,3.5vw,2.2rem)}
 h3{font-size:1.1rem}
 .stats dd{font-size:2rem}
 .handle strong{font-size:clamp(1.1rem,4.5vw,1.6rem);overflow-wrap:anywhere}
+
+/* Red box behind the headline on hover, like the "Overhyped?" thumbnail */
+.redbox{display:inline-block;position:relative;isolation:isolate;padding:.3em .4em;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+.redbox::before{content:"";position:absolute;inset:0;z-index:-1;background:#f5111d;box-shadow:0 0 30px rgba(245,17,29,.6);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.redbox:hover{transform:rotate(-1.5deg) scale(1.03)}
+.redbox:hover::before{transform:scaleX(1)}
+@media(prefers-reduced-motion:reduce){.redbox,.redbox::before{transition:none}.redbox:hover{transform:none}}
