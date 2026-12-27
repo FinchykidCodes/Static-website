@@ -42,7 +42,7 @@ async function getSubs(handle) {
 
 // My content section
 const YT_CHANNEL_ID = ""; // starts with UC (YouTube Settings > Advanced settings)
-const TWITCH_NAME = "fincykidyt";
+const TWITCH_NAME = "finchykidyt";
 
 function addPlayer(id, src, title, fallback) {
   const box = document.getElementById(id);
