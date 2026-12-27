@@ -1,10 +1,5 @@
-// Change these two lines to your own details
-const EMAIL = "you@example.com";
+// Your Discord handle
 const HANDLE = "@finchykid_mc";
-
-// Duplicate the marquee images so the loop is seamless
-const track = document.querySelector(".track");
-if (track) [...track.children].forEach(el => track.appendChild(el.cloneNode(true)));
 
 // Copy Discord handle
 const copyBtn = document.getElementById("copy");
@@ -17,20 +12,6 @@ copyBtn.addEventListener("click", async () => {
     copyBtn.textContent = "Press Ctrl+C to copy";
   }
   setTimeout(() => (copyBtn.textContent = "Copy handle"), 2000);
-});
-
-// Build an email from the brief form
-document.getElementById("brief").addEventListener("submit", e => {
-  e.preventDefault();
-  const d = Object.fromEntries(new FormData(e.target));
-  const body = [
-    "Channel: " + d.channel,
-    "Contact: " + d.contact,
-    "Upload date: " + (d.when || "not set"),
-    "",
-    d.idea || ""
-  ].join("\n");
-  location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("New thumbnail brief") + "&body=" + encodeURIComponent(body);
 });
 
 // Live YouTube subscriber counts (see "data-handle" attributes in index.html)
