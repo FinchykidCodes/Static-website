@@ -15,7 +15,7 @@ copyBtn.addEventListener("click", async () => {
 });
 
 // Live YouTube subscriber counts (see "data-handle" attributes in index.html)
-const YT_KEY = "PASTE_YOUR_KEY_HERE";
+const YT_KEY = "AIzaSyCqQk1VKH4rhE5VYSe7r1IQv8ZcV7PiHCQ";
 const fmt = n => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 2 }).format(n);
 
 async function getSubs(handle) {
@@ -37,11 +37,12 @@ async function getSubs(handle) {
     } catch (e) { /* keep the fallback text */ }
   }));
   const big = document.getElementById("biggest");
-  if (big && counts.length) big.textContent = fmt(Math.max(...counts));
+  const all = document.querySelectorAll(".client[data-handle]").length;
+  if (big && counts.length === all) big.textContent = fmt(Math.max(...counts));
 })();
 
 // My content section
-const YT_CHANNEL_ID = ""; // starts with UC (YouTube Settings > Advanced settings)
+const YT_CHANNEL_ID = "UCrinWY3OvOGUA3Ye3rTQgbw"; // starts with UC (YouTube Settings > Advanced settings)
 const TWITCH_NAME = "finchykidyt";
 
 function addPlayer(id, src, title, fallback) {
