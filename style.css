@@ -63,3 +63,8 @@ details{padding:1rem;margin-bottom:.75rem}summary{font-size:1.2rem;cursor:pointe
 .client:not(:empty)::before{content:", "}.client:not(:empty)::after{content:" subscribers"}
 @media(max-width:720px){.bar nav{display:none}}
 @media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+
+.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:1.25rem}
+.media article{background:var(--panel);border:3px solid var(--edge);padding:1rem;text-align:center}
+.player{aspect-ratio:16/9;background:var(--bg);border:3px solid var(--edge);display:grid;place-items:center;margin:.75rem 0 1rem;color:var(--mute)}
+.player iframe{width:100%;height:100%;border:0}
