@@ -68,9 +68,15 @@ function addPlayer(id, src, title, fallback) {
 addPlayer("yt", YT_CHANNEL_ID && "https://www.youtube.com/embed/videoseries?list=UU" + YT_CHANNEL_ID.slice(2),
   "My latest YouTube uploads", "New videos are on my YouTube channel.");
 
-// Twitch only plays on a real website, not from a file on your computer
-addPlayer("tw", location.hostname && "https://player.twitch.tv/?channel=" + TWITCH_NAME + "&parent=" + location.hostname + "&autoplay=false",
-  "My Twitch channel", "Catch my streams on Twitch.");
+// Twitch only plays on a real website. The player also tells us when you're live.
+if (location.hostname && window.Twitch) {
+  const player = new Twitch.Player("tw", { channel: TWITCH_NAME, width: "100%", height: "100%", autoplay: false, parent: [location.hostname] });
+  const live = document.getElementById("live");
+  player.addEventListener(Twitch.Player.ONLINE, () => (live.hidden = false));
+  player.addEventListener(Twitch.Player.OFFLINE, () => (live.hidden = true));
+} else {
+  document.getElementById("tw").textContent = "Catch my streams on Twitch.";
+}
 
 // Click a thumbnail to enlarge it
 const zoom = document.getElementById("zoom");
@@ -95,12 +101,54 @@ document.getElementById("zoomOrder").addEventListener("click", () => zoom.close(
 zoom.addEventListener("click", e => { if (e.target === zoom) zoom.close(); });
 
 // Sound effects
+let muted = false;
+try { muted = localStorage.getItem("muted") === "true"; } catch (e) {}
 const highlightSound = new Audio("assets/highlight.mp3");
 const buttonSound = new Audio("assets/button.mp3");
 function play(sound) {
+  if (muted) return;
   sound.currentTime = 0;
   // Browsers block sound until the visitor has clicked or pressed a key once
   sound.play().catch(() => {});
 }
 document.querySelector(".redbox").addEventListener("mouseenter", () => play(highlightSound));
 document.querySelectorAll(".btn").forEach(b => b.addEventListener("click", () => play(buttonSound)));
+
+// Order slots: change these two numbers as orders come and go
+const SLOTS_OPEN = 2;
+const SLOTS_TOTAL = 3;
+document.getElementById("slots").textContent = SLOTS_OPEN > 0
+  ? SLOTS_OPEN + " of " + SLOTS_TOTAL + " order slots open"
+  : "Order slots are full right now";
+
+// Achievement pop-up
+let toastTimer;
+function achievement(text) {
+  const t = document.getElementById("toast");
+  t.textContent = "Achievement unlocked: " + text;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 3000);
+}
+document.getElementById("copy").addEventListener("click", () =>
+  navigator.clipboard.writeText(HANDLE).then(() => achievement("Handle copied!")).catch(() => {}));
+
+// Order template
+const TEMPLATE = "Thumbnail order\nVideo title: \nStyle or example: \nMy Minecraft username: \nDeadline: ";
+document.getElementById("template").addEventListener("click", () =>
+  navigator.clipboard.writeText(TEMPLATE)
+    .then(() => achievement("Order template copied!"))
+    .catch(() => prompt("Copy this order template:", TEMPLATE)));
+
+// Mute button, remembered for next visit
+const muteBtn = document.getElementById("mute");
+function showMute() {
+  muteBtn.textContent = muted ? "Sound off" : "Sound on";
+  muteBtn.setAttribute("aria-pressed", muted);
+}
+muteBtn.addEventListener("click", () => {
+  muted = !muted;
+  try { localStorage.setItem("muted", muted); } catch (e) {}
+  showMute();
+});
+showMute();
