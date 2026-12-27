@@ -106,3 +106,8 @@ h3{font-size:1.1rem}
 .redbox:hover{transform:rotate(-1.5deg) scale(1.03)}
 .redbox:hover::before{transform:scaleX(1)}
 @media(prefers-reduced-motion:reduce){.redbox,.redbox::before{transition:none}.redbox:hover{transform:none}}
+
+/* Highlighter swipe: left to right, no tilt */
+.redbox:hover{transform:none}
+.redbox::before{transition:transform .45s cubic-bezier(.4,0,.6,1)}
+@media(prefers-reduced-motion:reduce){.redbox::before{transition:none}}
