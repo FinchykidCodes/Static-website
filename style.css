@@ -114,3 +114,9 @@ h3{font-size:1.1rem}
 
 .socials{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;max-width:none;margin-top:1.25rem}
 .disclaimer{width:100%;max-width:none;text-align:center;font-size:.9rem}
+
+.slots{margin:0 auto 1.25rem;width:fit-content;background:var(--green);border:3px solid var(--edge);padding:.4rem 1rem}
+.live{color:#ff4a4a;font-weight:600;margin:0 auto}
+.toast{position:fixed;right:1rem;bottom:1rem;max-width:calc(100% - 2rem);background:var(--panel);border:3px solid #ffe866;padding:.8rem 1.1rem;z-index:30;transform:translateY(200%);visibility:hidden;transition:transform .35s,visibility .35s}
+.toast.show{transform:none;visibility:visible}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
