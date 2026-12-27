@@ -120,3 +120,4 @@ h3{font-size:1.1rem}
 .toast{position:fixed;right:1rem;bottom:1rem;max-width:calc(100% - 2rem);background:var(--panel);border:3px solid #ffe866;padding:.8rem 1.1rem;z-index:30;transform:translateY(200%);visibility:hidden;transition:transform .35s,visibility .35s}
 .toast.show{transform:none;visibility:visible}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+.toast{padding:.25rem}.toast img{display:block;width:320px;max-width:100%;image-rendering:pixelated}
