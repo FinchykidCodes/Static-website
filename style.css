@@ -29,7 +29,7 @@ a{color:inherit}p{max-width:62ch}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;max-width:none}
 
 .marquee{overflow:hidden;margin-top:4rem;border-block:3px solid var(--edge);padding:1rem 0;background:var(--panel)}
-.track{display:flex;gap:1rem;padding-right:1rem;width:max-content;animation:slide 20s linear infinite}
+.track{display:flex;gap:1rem;padding-right:1rem;width:max-content;animation:slide 27s linear infinite}
 .m{width:280px;aspect-ratio:16/9;flex:none;border:3px solid var(--edge);background:var(--bg)}
 .m img,.grid img{width:100%;height:100%;object-fit:cover;display:block}
 @keyframes slide{to{transform:translateX(-50%)}}
@@ -60,9 +60,9 @@ details{padding:1rem;margin-bottom:.75rem}summary{font-size:1.2rem;cursor:pointe
 
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-bottom:3rem;color:var(--mute)}
 .foot p:last-child{display:flex;gap:1rem}
-.client:not(:empty)::before{content:", "}.client:not(:empty)::after{content:" subscribers"}
+.client:not(:empty)::after{content:" subscribers"}
 @media(max-width:720px){.bar nav{display:none}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:1.25rem}
 .media article{background:var(--panel);border:3px solid var(--edge);padding:1rem;text-align:center}
@@ -79,3 +79,8 @@ dialog p{margin:.75rem auto 0;max-width:none}
   .bar nav{display:flex;order:3;width:100%;overflow-x:auto;gap:1rem}
   html{scroll-padding-top:115px}
 }
+.marquee:hover .track{animation-play-state:paused}
+.clients{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;text-align:center}
+.clients li{background:var(--panel);border:3px solid var(--edge);padding:1.25rem}
+.clients img{width:96px;height:96px;object-fit:cover;border:3px solid var(--edge);margin:0 auto .75rem;display:block}
+.clients p{margin:auto;color:var(--mute)}
