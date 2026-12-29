@@ -1,4 +1,4 @@
-@font-face{font-family:"Minecraft Five";src:url("assets/minecraft-five-bold.otf") format("opentype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Minecraft Five";src:url("assets/minecraft-five-bold.otf") format("opentype");font-weight:100 900;font-display:swap;ascent-override:100%;descent-override:0%;line-gap-override:0%}
 :root{--bg:#1e1e1f;--panel:#313233;--ink:#fff;--mute:#d0d1d4;--green:#3c8527;--dark:#1d4d13;--edge:#000;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
