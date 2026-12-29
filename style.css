@@ -123,3 +123,7 @@ h3{font-size:1.1rem}
 .toast{padding:.25rem}.toast img{display:block;width:320px;max-width:100%;image-rendering:pixelated}
 .edits{max-width:800px;margin:auto}
 .icon{width:2.25rem;height:2.25rem;vertical-align:middle;image-rendering:pixelated}.btn .icon{width:1.5rem;height:1.5rem}.links,.foot p{align-items:center}
+
+/* Keep icons centred with the button text */
+.btn:has(.icon){display:inline-flex;align-items:center;justify-content:center;gap:.6rem}
+.btn .icon{display:block;flex:none}
