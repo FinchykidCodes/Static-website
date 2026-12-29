@@ -121,3 +121,4 @@ h3{font-size:1.1rem}
 .toast.show{transform:none;visibility:visible}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 .toast{padding:.25rem}.toast img{display:block;width:320px;max-width:100%;image-rendering:pixelated}
+.edits{max-width:800px;margin:auto}
