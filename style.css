@@ -122,3 +122,4 @@ h3{font-size:1.1rem}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 .toast{padding:.25rem}.toast img{display:block;width:320px;max-width:100%;image-rendering:pixelated}
 .edits{max-width:800px;margin:auto}
+.icon{width:2.25rem;height:2.25rem;vertical-align:middle;image-rendering:pixelated}.btn .icon{width:1.5rem;height:1.5rem}.links,.foot p{align-items:center}
