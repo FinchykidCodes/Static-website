@@ -131,3 +131,10 @@ h3{font-size:1.1rem}
 .rates{max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1.25rem}
 .rates article .btn{margin-top:auto;align-self:flex-start}
 .sample{width:100%;aspect-ratio:1;object-fit:cover;border:3px solid var(--edge)}
+
+/* Prices in one row; profile pictures in their own section */
+.rates{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;max-width:none}
+.rates article{flex:1 1 260px;max-width:440px}
+.pfp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2rem}
+.pfp img{width:min(320px,100%);aspect-ratio:1;border:3px solid var(--edge)}
+.pfp .price{margin-bottom:.5rem}.pfp .btn{margin-top:1.25rem}
