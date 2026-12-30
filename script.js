@@ -155,3 +155,29 @@ muteBtn.addEventListener("click", () => {
   showMute();
 });
 showMute();
+
+// Currency switcher: edit the prices in index.html (data-usd, data-gbp, data-eur)
+const currency = document.getElementById("currency");
+function showPrices() {
+  document.querySelectorAll(".price[data-usd]").forEach(p => (p.textContent = p.getAttribute("data-" + currency.value.toLowerCase())));
+}
+try { currency.value = localStorage.getItem("currency") || "USD"; } catch (e) { currency.value = "USD"; }
+if (!currency.value) currency.value = "USD";
+currency.addEventListener("change", () => {
+  try { localStorage.setItem("currency", currency.value); } catch (e) {}
+  showPrices();
+});
+showPrices();
+
+// Live exchange rates (free, no key). If this fails, the fixed prices stay.
+fetch("https://api.frankfurter.dev/v1/latest?base=USD&symbols=GBP,EUR")
+  .then(r => (r.ok ? r.json() : Promise.reject()))
+  .then(({ rates }) => {
+    document.querySelectorAll(".price[data-usd]").forEach(p => {
+      const usd = Number(p.dataset.usd.replace(/[^0-9.]/g, ""));
+      if (rates.GBP) p.dataset.gbp = "from £" + Math.round(usd * rates.GBP);
+      if (rates.EUR) p.dataset.eur = "from €" + Math.round(usd * rates.EUR);
+    });
+    showPrices();
+  })
+  .catch(() => {});
