@@ -147,3 +147,7 @@ h3{font-size:1.1rem}
 
 .currency{margin:0 auto 1.25rem;width:fit-content}
 .currency select{font:inherit;background:var(--panel);color:var(--ink);border:3px solid var(--edge);padding:.3rem .6rem;margin-left:.5rem}
+
+.currency{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;max-width:none}
+.currency label{font-family:"Minecraft Five",system-ui,sans-serif;margin-right:.4rem}
+.currency select[hidden]{display:none}
