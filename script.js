@@ -181,3 +181,29 @@ fetch("https://api.frankfurter.dev/v1/latest?base=USD&symbols=GBP,EUR")
     showPrices();
   })
   .catch(() => {});
+
+// Minecraft-style currency buttons (they drive the hidden dropdown)
+const choices = [...currency.options].map(o => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "btn small";
+  b.textContent = o.textContent;
+  b.dataset.value = o.value;
+  b.addEventListener("click", () => {
+    play(buttonSound);
+    currency.value = o.value;
+    currency.dispatchEvent(new Event("change"));
+    showChoice();
+  });
+  return b;
+});
+function showChoice() {
+  choices.forEach(b => {
+    const on = b.dataset.value === currency.value;
+    b.classList.toggle("ghost", !on);
+    b.setAttribute("aria-pressed", on);
+  });
+}
+currency.hidden = true;
+currency.parentElement.append(...choices);
+showChoice();
