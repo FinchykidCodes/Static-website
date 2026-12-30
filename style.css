@@ -152,10 +152,10 @@ h3{font-size:1.1rem}
 .currency label{font-family:"Minecraft Five",system-ui,sans-serif;margin-right:.4rem}
 .currency select[hidden]{display:none}
 
-/* Review shown as a Discord message */
-.dm{display:flex;gap:1rem;align-items:flex-start;background:#313338;color:#dbdee1;border-radius:8px;border:3px solid var(--edge);box-shadow:none;font-family:Figtree,system-ui,sans-serif}
-.dm img{width:48px;height:48px;border-radius:50%;flex:none}
-.dm-name{margin-bottom:.15rem}.dm-name strong{color:#fff}
-.dm-name span{font-size:.8rem;color:#949ba4;margin-left:.35rem}
-.dm footer{font-size:.8rem;color:#949ba4}
-.dm img{object-fit:cover}
+/* Review shown as a Discord direct message */
+.dc{background:#1a1a1e;color:#dbdee1;border:3px solid var(--edge);border-radius:8px;overflow:hidden;text-align:left;font:400 .95rem/1.4 Figtree,system-ui,sans-serif}
+.dc-head{padding:.6rem 1rem;border-bottom:1px solid #2e2f34;font-weight:600;color:#fff}
+.dc-msg{display:flex;gap:.75rem;padding:.6rem 1rem 0}
+.dc-msg img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:top;flex:none}
+.dc-msg strong{color:#fff}.dc-msg span{font-size:.75rem;color:#949ba4;margin-left:.3rem}
+.dc-box{margin:1rem;padding:.55rem 1rem;background:#222327;border-radius:8px;color:#7d818a}
