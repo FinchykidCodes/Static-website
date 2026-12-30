@@ -138,3 +138,8 @@ h3{font-size:1.1rem}
 .pfp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2rem}
 .pfp img{width:min(320px,100%);aspect-ratio:1;border:3px solid var(--edge)}
 .pfp .price{margin-bottom:.5rem}.pfp .btn{margin-top:1.25rem}
+
+/* Avatar picture with its own price card beside it */
+.pfp{align-items:stretch;gap:1.25rem}
+.pfp article{flex:1 1 260px;max-width:440px;display:flex;flex-direction:column;gap:.75rem;padding:1.5rem;background:var(--panel);border:3px solid var(--edge);box-shadow:inset 2px 2px 0 #5a5b5c}
+.pfp .btn{margin-top:auto;align-self:flex-start}
