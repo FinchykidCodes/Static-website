@@ -144,3 +144,6 @@ h3{font-size:1.1rem}
 .pfp article{flex:1 1 260px;max-width:440px;display:flex;flex-direction:column;gap:.75rem;padding:1.5rem;background:var(--panel);border:3px solid var(--edge);box-shadow:inset 2px 2px 0 #5a5b5c}
 .pfp .btn{margin-top:auto;align-self:flex-start}
 .rates .price{font-size:1.4rem}.rates article{display:flex;flex-direction:column}
+
+.currency{margin:0 auto 1.25rem;width:fit-content}
+.currency select{font:inherit;background:var(--panel);color:var(--ink);border:3px solid var(--edge);padding:.3rem .6rem;margin-left:.5rem}
