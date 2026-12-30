@@ -127,3 +127,7 @@ h3{font-size:1.1rem}
 /* Keep icons centred with the button text */
 .btn:has(.icon){display:inline-flex;align-items:center;justify-content:center;gap:.6rem}
 .btn .icon{display:block;flex:none}
+
+.rates{max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1.25rem}
+.rates article .btn{margin-top:auto;align-self:flex-start}
+.sample{width:100%;aspect-ratio:1;object-fit:cover;border:3px solid var(--edge)}
